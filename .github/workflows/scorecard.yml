@@ -1,3 +1,4 @@
+# DE-ONBOARDED from actions.lock: immutable reusable calls use the callee lock.
 # This workflow is managed by gh actions-lock.
 # SPDX-License-Identifier: MPL-2.0
 name: OSSF Scorecard
