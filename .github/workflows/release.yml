@@ -18,6 +18,7 @@ permissions:
 
 jobs:
   build:
+    timeout-minutes: 30
     name: Build Artifacts
     runs-on: ubuntu-latest
     permissions:
@@ -42,6 +43,7 @@ jobs:
       #     path: target/release/
 
   changelog:
+    timeout-minutes: 10
     name: Generate Changelog
     runs-on: ubuntu-latest
     permissions:
@@ -87,6 +89,7 @@ jobs:
           retention-days: 5
 
   release:
+    timeout-minutes: 15
     name: Create GitHub Release
     needs: [build, changelog]
     runs-on: ubuntu-latest
